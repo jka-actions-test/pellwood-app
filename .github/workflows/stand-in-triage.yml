@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
-      issues: read
+      issues: write
     outputs:
       wishes: ${{ steps.agent.outputs.wishes }}
     steps:
